@@ -1,0 +1,14 @@
+tempel/templates
+  h_76dde7977e1f21 78-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "10.60.1",
+  "base_commit_sha": "baeb8e9676ebea66184a53fffeb8559984b05d6c",
+  "prompts": {},
+  "humans": {
+    "h_76dde7977e1f21": {
+      "author": "xuchengpeng <chuckxcp@qq.com>"
+    }
+  }
+}
